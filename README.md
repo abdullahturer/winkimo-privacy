@@ -1,3 +1,3 @@
-Winkimo privacy policy page (Turkish and English), served with GitHub Pages.
+Fampeli privacy policy page (Turkish and English), served with GitHub Pages.
 
 https://abdullahturer.github.io/winkimo-privacy/
